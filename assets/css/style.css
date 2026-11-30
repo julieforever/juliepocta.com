@@ -76,7 +76,7 @@ h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); }
 .underlined { position: relative; display: inline-block; }
 .squiggle { position: absolute; left: -4%; bottom: -.3em; width: 108%; height: .4em; overflow: visible; }
 .squiggle path { fill: none; stroke: var(--green); stroke-width: 4px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
-.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
+.cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px; }
 .card { text-decoration: none; display: flex; flex-direction: column; gap: .6rem; }
 .card img { aspect-ratio: 1; object-fit: cover; width: 100%; transition: transform .2s; }
 .card:hover img { transform: scale(1.02); }
