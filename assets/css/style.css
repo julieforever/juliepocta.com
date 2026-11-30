@@ -76,11 +76,11 @@ h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); }
 .underlined { position: relative; display: inline-block; }
 .squiggle { position: absolute; left: -4%; bottom: -.3em; width: 108%; height: .4em; overflow: visible; }
 .squiggle path { fill: none; stroke: var(--green); stroke-width: 4px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
-.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 2rem 1.5rem; }
-.card { text-decoration: none; display: flex; flex-direction: column; gap: .75rem; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
+.card { text-decoration: none; display: flex; flex-direction: column; gap: .6rem; }
 .card img { aspect-ratio: 1; object-fit: cover; width: 100%; transition: transform .2s; }
 .card:hover img { transform: scale(1.02); }
-.card span { font-family: var(--serif); font-size: 1.35rem; letter-spacing: -0.02em; }
+.card span { font-family: var(--serif); font-size: clamp(1.35rem, 2vw, 1.6rem); letter-spacing: -0.02em; line-height: 1.2; }
 
 /* project pages */
 .project-title { padding: 3rem 0 3.5rem; }
@@ -141,12 +141,14 @@ h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); }
   .scribble path { animation: none; stroke-dashoffset: 0; }
 }
 @media (max-width: 900px) {
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cols-1 { grid-template-columns: 1fr; }
   .cols-1 p { max-width: 36rem; }
   .note-row { grid-template-columns: 1fr; }
 }
 @media (max-width: 760px) {
+  .cards { grid-template-columns: 1fr; }
   .hero .wrap { grid-template-columns: 1fr; }
   .hero-image { padding-top: 0; }
   .hi { padding-left: .3em; }
