@@ -106,3 +106,8 @@
     requestAnimationFrame(tick);
   });
 })();
+
+// Keep the footer copyright year current.
+Array.prototype.forEach.call(document.querySelectorAll('.year'), function (el) {
+  el.textContent = new Date().getFullYear();
+});
