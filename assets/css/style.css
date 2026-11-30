@@ -26,7 +26,8 @@ h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* header */
-.site-header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding: 1.6rem var(--gutter); }
+.site-header { padding: 1.6rem 0; }
+.site-header .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
 .site-header.blue { background: var(--blue); }
 .site-header.yellow { background: var(--yellow); }
 .site-title { font-family: var(--serif); font-size: 1.4rem; text-decoration: none; letter-spacing: -0.02em; }
