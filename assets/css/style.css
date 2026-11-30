@@ -101,7 +101,7 @@ h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); }
 .gallery { columns: 4 220px; column-gap: 1.5rem; }
 .gallery > a, .gallery > figure { display: block; break-inside: avoid; margin: 0 0 1.5rem; }
 /* Gift cards: an even grid so every card lines up (all cards share the same shape). */
-.gallery.card-grid { columns: auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
+.gallery.card-grid { columns: auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px; }
 @media (max-width: 900px) { .gallery.card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .gallery.card-grid > a { margin: 0; }
 .gallery.card-grid img { aspect-ratio: 557 / 351; object-fit: cover; border-radius: 4%/6%; }
