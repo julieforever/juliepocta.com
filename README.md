@@ -16,3 +16,9 @@ Julie Pocta's portfolio: a plain static site for GitHub Pages. No build step, no
 ## Editing
 Edit the HTML files directly. Each project page is `work/<project>/index.html`.
 To add an image to a gallery, copy one of the existing `<a href="..."><img ...></a>` lines.
+
+## Previewing changes
+Every branch and pull request gets its own Cloudflare preview link
+(`<branch>.juliepocta.pages.dev`, shown on the pull request). Check it, then merge.
+Merging to `main` updates the live site on GitHub Pages.
+`_headers` keeps the preview links out of search engines; GitHub Pages ignores it.
