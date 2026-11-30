@@ -57,7 +57,7 @@ h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); }
 .scribble path { fill: none; stroke: var(--red); stroke-width: .1em; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; stroke-width: 4.5px; stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw .7s .3s ease-in-out forwards; }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 .buttons { display: flex; gap: var(--btn-gap); flex-wrap: wrap; margin-top: 2rem; }
-.button, .pill { border: 1px solid var(--green); border-radius: 300px; padding: 1.2rem 2rem; line-height: 1.6; text-decoration: none; }
+.button, .pill { border: 1px solid var(--green); border-radius: 300px; padding: 1.2rem 2rem; font-size: 1rem; line-height: 1.6; text-decoration: none; }
 .button { background: var(--green); color: var(--cream); }
 .button:hover { background: var(--red); border-color: var(--red); }
 .social { text-align: center; padding-top: 2.5rem; }
